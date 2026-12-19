@@ -48,6 +48,4 @@ node app.js
 
 Open `http://localhost:3000/` to see the demo greeting and version, or request `http://localhost:3000/health` for the health response.
 
-## Demo
 
-**Demo GIF:** _Add the auto-deploy demonstration GIF here._
